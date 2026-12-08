@@ -12,7 +12,7 @@
 
 <img src="https://img.shields.io/badge/NOURIQ-0F766E?style=for-the-badge" alt="NOURIQ theme" />
 
-[Repository](https://github.com/aradhana-bit/NOURIQ) · [GitHub Profile](https://github.com/aradhana-bit)
+**[Live UI Demo](https://nouriq-five.vercel.app)** · [Repository](https://github.com/aradhana-bit/NOURIQ) · [GitHub Profile](https://github.com/aradhana-bit)
 
 </div>
 
@@ -151,7 +151,8 @@ The project is deployed on Render.
 
 | Component | URL |
 |---|---|
-| Web Application | [https://nouriq-cafeteria-web.onrender.com](https://nouriq-cafeteria-web.onrender.com) |
+| **Live UI Demo (this repository)** | [https://nouriq-five.vercel.app](https://nouriq-five.vercel.app) |
+| Previous Render Web Application | [https://nouriq-cafeteria-web.onrender.com](https://nouriq-cafeteria-web.onrender.com) |
 | Backend API | [https://nouriq-cafeteria-api.onrender.com](https://nouriq-cafeteria-api.onrender.com) |
 | API Health Check | [https://nouriq-cafeteria-api.onrender.com/api/health](https://nouriq-cafeteria-api.onrender.com/api/health) |
 
