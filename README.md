@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="NOURIQ — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # NOURIQ
 
 **A university cafeteria operations and food waste management platform.**
