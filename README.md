@@ -1,16 +1,14 @@
-<h1 align="center">NOURIQ</h1>
+<div align="center">
 
-A full-stack web application for managing university cafeteria operations and food waste through centralized student records, menu data, attendance, food preparation, inventory, purchasing, and waste monitoring.
+# NOURIQ
 
-<p align="center">
-  <strong>University Cafeteria & Food Waste Management System</strong><br />
-  React · Vite · Node.js · Express · MySQL
-</p>
+**A university cafeteria operations and food waste management platform.**
 
-<p align="center">
-  <a href="https://nouriq-cafeteria-web.onrender.com">Live Application</a> ·
-  <a href="https://nouriq-cafeteria-api.onrender.com/api/health">API Health</a>
-</p>
+<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+
+[Repository](https://github.com/aradhana-bit/NOURIQ) · [GitHub Profile](https://github.com/aradhana-bit)
+
+</div>
 
 ---
 
