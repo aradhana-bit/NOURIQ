@@ -4,7 +4,7 @@
 
 **A university cafeteria operations and food waste management platform.**
 
-<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+<img src="https://img.shields.io/badge/NOURIQ-0F766E?style=for-the-badge" alt="NOURIQ theme" />
 
 [Repository](https://github.com/aradhana-bit/NOURIQ) · [GitHub Profile](https://github.com/aradhana-bit)
 
